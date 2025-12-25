@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+.calculator-container {
+  background-color: #f2f2f2;
+  padding: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.calculator-container input {
+  width: 450px;
+  height: 50px;
+  font-size: 25px;
+  padding: 20px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+
+  border-radius: 5px;
+}
+
+.calculator-container button {
+  width: 100px;
+  height: 50px;
+  font-size: 30px;
+  text-align: center;
+  margin-top: 10px;
+  margin-right: 13px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.buttons {
+  margin-top: 30px;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.buttons div:nth-child(1) button {
+  background-color: #0074d9;
+  color: white;
+}
+
+.buttons div:nth-child(1) button:nth-child(1) {
+  background-color: red;
+  color: white;
+}
+
+.buttons div:nth-child(2) button:nth-child(4) {
+  background-color: #0074d9;
+  color: white;
+}
+
+.buttons div:nth-child(3) button:nth-child(4) {
+  background-color: #01ff70;
+  color: white;
+}
+
+.buttons div:nth-child(3) {
+  position: relative;
+}
+
+.equal {
+  position: absolute;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  display: flex;
+  right: 0;
+  top: 0;
+  justify-content: center;
+  flex-direction: column;
+}
